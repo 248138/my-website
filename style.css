@@ -129,6 +129,11 @@ p {
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-image: url(images/PlanPage_bg_image.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 1em;
+    margin-bottom: 1em;
 }
 
 .plan_head {
@@ -140,6 +145,7 @@ p {
 
 .check_box {
     display: flex;
+    align-items: center;
 }
 
 .outside {
@@ -162,14 +168,68 @@ p {
 
 .text {
     font: sans-serif;
+    text-align: center;
+    color: #202842;
 }
 
 .plan_body {
     display: flex;
+    justify-content: space-around;
 }
 
-.plan_1 {
+.plan {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+    background-color: white;
+    margin: .5em;
+    padding: .7em;
+    border-radius: 5px;
+    border-radius: 5px;
+}
+
+.gray_button {
+    border: 1px solid #90a7fe;
+    color: #90a7fe;
+    padding: .5em;
+}
+
+.blue_button {
+    background-color: #4265e3;
+    padding: .5em;
+    color: white;
+}
+
+.bullet {
+    color: #202842;
+}
+
+.bullet_3 {
+    display: flex;
+}
+
+.small_text {
+    color: #90a7fe;
+    margin-left: .5em;
+    border: 1px solid #90a7fe;
+    padding: .2em;
+    font-size: .8em;
+    text-align: center;
+}
+
+.price {
+    font-size: 2.5em;
+}
+
+.cost {
+    display: flex;
+    align-items: center;
+}
+
+.final_text {
+    color: #90a7fe;
+    background-color: white;
+    padding: .3em;
+    font-size: .8em;
 }
